@@ -7,9 +7,9 @@ I am a passionate **Full-Stack Engineer** based in Montreal, QC, dedicated to bu
 ---
 
 ### 🚀 **What I Do**
-- **Architecture**: Designing scalable microservices using **Node.js**, **GraphQL**, and **AWS Lambda**.
-- **Specialization**: Implementing **AI-driven automation** and real-time data platforms.
-- **Frontend**: Creating cinematic "scrollytelling" experiences with **Next.js**, **Tailwind CSS**, and **Framer Motion**.
+- **Architecture**: Designing scalable microservices using **Python**, **Node.js**, **FastAPI**, and **AWS Lambda**.
+- **AI & Automation**: Building **autonomous video generation pipelines**, neural voice synthesis, and multi-model AI integrations.
+- **Frontend**: Creating cinematic "scrollytelling" experiences with **Next.js**, **React**, **Tailwind CSS**, and **Framer Motion**.
 - **Philosophy**: Driven by reliability, security, and exceptional user experience.
 
 ---
@@ -18,10 +18,23 @@ I am a passionate **Full-Stack Engineer** based in Montreal, QC, dedicated to bu
 
 | **Category** | **Technologies** |
 | :--- | :--- |
-| **Frontend** | React, Next.js, TypeScript, Tailwind CSS, Framer Motion |
-| **Backend** | Node.js, PHP, WordPress, GraphQL, Apollo |
-| **Databases** | PostgreSQL, Redis, Hasura, MySQL |
-| **Cloud/AI** | AWS (Lambda, EC2, S3), OpenAI API, Serverless, Microservices |
+| **Frontend** | React, Next.js, TypeScript, Tailwind CSS, Framer Motion, Vite |
+| **Backend** | Python, FastAPI, Node.js, Express.js, PHP, GraphQL, REST APIs |
+| **Databases** | PostgreSQL, SQLite, Supabase, Hasura, Redis, MySQL |
+| **Cloud / AI / Automation** | Google Gemini 2.5 Flash, OpenAI API, Edge TTS, MoviePy, YouTube Data API v3, AWS (Lambda, EC2, S3) |
+
+---
+
+### 🌟 **Featured Projects**
+
+- 🎬 **[YouTube Shorts AI Automation Studio](https://github.com/yashpatel521/youtube-short-AI-automation)** — Autonomous desktop studio automating 9:16 vertical video script generation, neural voice synthesis, clip splicing, and auto-publishing to YouTube.
+  - *Tech*: `Python`, `FastAPI`, `React 19`, `Vite`, `Gemini 2.5 Flash`, `Edge TTS`, `MoviePy`, `SQLite`, `YouTube API`
+- 🎨 **[L'Original – Urban Art Gallery & Platform](https://www.loriginal.org/)** — Live production front-end engineering, mobile-first responsive UI, interactive artist card-swipe engine, and multilingual review carousels.
+  - *Tech*: `React`, `Next.js`, `Tailwind CSS`, `TypeScript`, `Framer Motion`, `Vercel`
+- 🎲 **[Sixywin](https://sixywin.com/)** — Web-based lottery-style game featuring daily spins, leaderboards, virtual currency rewards, and ad monetization. ([Frontend](https://github.com/yashpatel521/sixywin-frontend) | [Backend](https://github.com/yashpatel521/sixywin-backend))
+  - *Tech*: `React.js`, `Supabase`, `Tailwind CSS`, `Vercel`
+- 🤖 **[AI Translation App](https://github.com/yashpatel521/translation-app)** — Multi-model translation app comparing ChatGPT, Gemini, and DeepL with OCR image text extraction.
+  - *Tech*: `Express.js`, `TypeORM`, `TypeScript`, `SQLite`
 
 ---
 
