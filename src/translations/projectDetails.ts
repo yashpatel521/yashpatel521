@@ -293,7 +293,10 @@ export const projectDetails: ProjectDetailTranslationItem[] = [
       "SQLite",
       "YouTube API",
     ],
-    link: "https://github.com/yashpatel521/youtube-short-AI-automation",
+    link: "https://www.youtube.com/@factpulseai100",
+    githubLinks: {
+      repo: "https://github.com/yashpatel521/youtube-short-AI-automation",
+    },
   },
   {
     id: 2,

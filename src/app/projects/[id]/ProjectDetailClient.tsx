@@ -112,12 +112,29 @@ export default function ProjectDetailClient({ id }: ProjectDetailClientProps) {
                         {lang === "fr" ? "Voir le Code" : "View Code"}{" "}
                         <Github size={16} />
                       </>
+                    ) : project.link.includes("youtube.com") ? (
+                      <>
+                        {lang === "fr" ? "Chaîne YouTube" : "YouTube Channel"}
+                        <ExternalLink size={16} />
+                      </>
                     ) : (
                       <>
                         {lang === "fr" ? "Visiter le Site" : "Visit Website"}
                         <ExternalLink size={16} />
                       </>
                     )}
+                  </a>
+                )}
+
+                {project.githubLinks?.repo && (
+                  <a
+                    href={project.githubLinks.repo}
+                    target="_blank"
+                    rel="noreferrer"
+                    className="flex items-center gap-2 h-12 px-6 rounded-full bg-white/5 border border-white/10 text-white font-medium transition-all hover:bg-white/10 hover:border-white/20 text-sm"
+                  >
+                    {lang === "fr" ? "Voir le Code" : "View Code"}{" "}
+                    <Github size={16} />
                   </a>
                 )}
 

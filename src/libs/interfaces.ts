@@ -70,6 +70,7 @@ export interface ProjectTranslationItem {
   githubLinks?: {
     frontend?: string;
     backend?: string;
+    repo?: string;
   };
 }
 
@@ -98,6 +99,7 @@ export interface ProjectDetailTranslationItem {
   githubLinks?: {
     frontend?: string;
     backend?: string;
+    repo?: string;
   };
 }
 

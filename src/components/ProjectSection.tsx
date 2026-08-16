@@ -168,6 +168,28 @@ export default function ProjectSection() {
                           <>
                             {t(projects.viewCode)} <Github size={16} />
                           </>
+                        ) : project.link.includes("youtube.com") ? (
+                          <>
+                            {lang === "fr"
+                              ? "Chaîne YouTube"
+                              : "YouTube Channel"}
+                            <svg
+                              xmlns="http://www.w3.org/2000/svg"
+                              width="16"
+                              height="16"
+                              viewBox="0 0 24 24"
+                              fill="none"
+                              stroke="currentColor"
+                              strokeWidth="2"
+                              strokeLinecap="round"
+                              strokeLinejoin="round"
+                              className="lucide lucide-external-link"
+                            >
+                              <path d="M15 3h6v6" />
+                              <path d="M10 14 21 3" />
+                              <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6" />
+                            </svg>
+                          </>
                         ) : (
                           <>
                             {lang === "fr"
@@ -191,6 +213,17 @@ export default function ProjectSection() {
                             </svg>
                           </>
                         )}
+                      </a>
+                    )}
+
+                    {project.githubLinks?.repo && (
+                      <a
+                        href={project.githubLinks.repo}
+                        target="_blank"
+                        rel="noreferrer"
+                        className="flex items-center gap-2 h-12 px-6 rounded-full bg-white/5 border border-white/10 text-white font-medium transition-all hover:bg-white/10 hover:border-white/20"
+                      >
+                        {t(projects.viewCode)} <Github size={16} />
                       </a>
                     )}
 
