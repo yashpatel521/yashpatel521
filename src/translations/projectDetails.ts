@@ -446,101 +446,10 @@ export const projectDetails: ProjectDetailTranslationItem[] = [
       "NextAuth.js",
       "Zustand",
     ],
-    link: "https://github.com/yashpatel521/Stock-AI-terminal",
-  },
-  {
-    id: 2,
-    title: {
-      fr: "Plateforme IA Entreprise & Données en Temps Réel",
-      en: "Enterprise AI & Real-Time Data Platform",
+    link: "https://trade-view-ten.vercel.app/",
+    githubLinks: {
+      repo: "https://github.com/yashpatel521/Stock-AI-terminal",
     },
-    subtitle: {
-      fr: "Architecture Microservices, Automatisation IA & Données en Direct",
-      en: "Microservices Architecture, AI Automation & Live Data Streaming",
-    },
-    overview: {
-      fr: "Une plateforme d'entreprise hautement évolutive conçue pour orchestrer des microservices complexes, exécuter des agents d'automatisation IA (via OpenAI API) et transmettre des flux de données en direct via GraphQL. Déployée sur un environnement cloud résilient pour assurer la robustesse de l'infrastructure.",
-      en: "A highly-scalable enterprise platform built to coordinate complex microservices, trigger autonomous AI workflows (via OpenAI APIs), and stream live transactional records using GraphQL channels. Deployed on a serverless cloud environment to guarantee uptime under high concurrency.",
-    },
-    challenges: [
-      {
-        title: {
-          fr: "Performance des flux de données en temps réel",
-          en: "Real-Time Subscription Performance",
-        },
-        description: {
-          fr: "Sous forte charge de trafic concurrent, la base de données rencontrait des goulots d'étranglement lors des abonnements. Solution : Indexation PostgreSQL optimisée et mise en œuvre du pooling de connexions Hasura.",
-          en: "Under high concurrency, simultaneous query updates choked the subscription tunnels. Solution: Tuned PostgreSQL database indices and deployed Hasura transaction-level connection pooling.",
-        },
-      },
-    ],
-    features: [
-      {
-        fr: "Passerelle GraphQL en direct avec abonnements temps réel pour tableaux de bord interactifs.",
-        en: "Live GraphQL subscriptions generating real-time charting and data telemetry.",
-      },
-      {
-        fr: "Flux de travail alimentés par l'IA réduisant de 60% le temps de traitement des documents d'entreprise.",
-        en: "AI-integrated document ingestion, reducing workflow processing overhead by 60%.",
-      },
-      {
-        fr: "Sécurité d'accès rigoureuse grâce à la sécurité au niveau des lignes (RLS) intégrée.",
-        en: "Strict multi-tenant isolation via database Row-Level Security (RLS).",
-      },
-    ],
-    techExplanation: [
-      {
-        tech: "Node.js / GraphQL",
-        explanation: {
-          fr: "Permet de concevoir des microservices rapides et modulaires reliés par un schéma GraphQL unifié.",
-          en: "Enables fast, modular backend controllers linked together through a unified GraphQL schema.",
-        },
-      },
-      {
-        tech: "Hasura / PostgreSQL",
-        explanation: {
-          fr: "Offre une API GraphQL instantanée sur PostgreSQL avec un contrôle d'accès basé sur les rôles.",
-          en: "Generates an instant, highly-performant GraphQL wrapper over PostgreSQL database engines.",
-        },
-      },
-      {
-        tech: "AWS (Lambda & ECS)",
-        explanation: {
-          fr: "Héberge les tâches planifiées et les calculs sans serveur à la demande pour réduire les coûts d'infrastructure.",
-          en: "Hosts containerized workers and serverless computational units for pay-as-you-go scaling.",
-        },
-      },
-    ],
-    contributions: [
-      {
-        fr: "Développement de l'intégration de l'API OpenAI pour automatiser la classification et l'extraction de données complexes.",
-        en: "Integrated OpenAI API pipelines to automate data categorization and complex text extraction.",
-      },
-      {
-        fr: "Définition de structures de contrôle d'accès sécurisées à base de jetons JWT.",
-        en: "Wrote granular, custom JWT-based authenticators protecting sensitive client routes.",
-      },
-      {
-        fr: "Optimisation de requêtes SQL lentes, améliorant de 30% la réactivité de la base de données.",
-        en: "Redesigned slow-performing database queries, cutting general API response latency by 30%.",
-      },
-    ],
-    metrics: [
-      {
-        label: { fr: "Disponibilité Système", en: "System Uptime" },
-        value: "99.9%",
-      },
-      {
-        label: { fr: "API Développées", en: "APIs Managed" },
-        value: "12+",
-      },
-      {
-        label: { fr: "Effort Manuel", en: "Manual Effort" },
-        value: "-60%",
-      },
-    ],
-    image: `${IMG_PATH}/projects/1.png`,
-    tech: ["Node.js", "Hasura", "AWS", "GraphQL", "PostgreSQL", "OpenAI API"],
   },
   {
     id: 3,

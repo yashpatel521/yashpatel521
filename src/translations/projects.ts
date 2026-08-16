@@ -106,24 +106,10 @@ export const projects: {
         "NextAuth.js",
         "Zustand",
       ],
-      link: "https://github.com/yashpatel521/Stock-AI-terminal",
-    },
-    {
-      id: 2,
-      title: {
-        fr: "Plateforme IA Entreprise & Données en Temps Réel",
-        en: "Enterprise AI & Real-Time Data Platform",
+      link: "https://trade-view-ten.vercel.app/",
+      githubLinks: {
+        repo: "https://github.com/yashpatel521/Stock-AI-terminal",
       },
-      category: {
-        fr: "Oct 2024 – Nov 2025",
-        en: "Oct 2024 – Nov 2025",
-      },
-      description: {
-        fr: "Une plate-forme évolutive basée sur des microservices permettant l'analyse de données en temps réel, les flux de travail multi-locataires et la prise de décision propulsée par l'IA. Optimisée pour la performance et la gestion sécurisée des données.",
-        en: "A scalable microservices-based platform enabling real-time data analytics, multi-tenant workflows, and AI-driven decision making. Optimized for performance and secure data handling.",
-      },
-      image: `${IMG_PATH}/projects/1.png`,
-      tech: ["Node.js", "Hasura", "AWS", "GraphQL"],
     },
     {
       id: 3,
