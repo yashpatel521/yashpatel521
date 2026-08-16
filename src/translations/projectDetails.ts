@@ -299,6 +299,156 @@ export const projectDetails: ProjectDetailTranslationItem[] = [
     },
   },
   {
+    id: 9,
+    title: {
+      fr: "Terminal d'Analyse Boursière IA",
+      en: "Stock AI Terminal",
+    },
+    subtitle: {
+      fr: "Plateforme d'Analyse Boursière Temps Réel & Renseignements IA",
+      en: "Real-Time Stock Analytics & Institutional AI Intelligence",
+    },
+    overview: {
+      fr: "Stock AI Terminal est un cockpit d'analyse boursière moderne et performant conçu pour offrir aux investisseurs des données de marché en direct et des rapports d'analyse financière générés par l'IA. Le terminal associe des flux de prix WebSockets en temps réel, des graphiques boursiers interactifs TradingView, un algorithme de scan de marché macroéconomique via l'API Google Gemini Pro, et une architecture multi-utilisateurs sécurisée sous Next.js et SQLite.",
+      en: "Stock AI Terminal is a high-performance financial analytics workstation built to empower traders with real-time market data streaming and AI-generated trading intelligence. The platform combines live WebSocket pricing feeds, TradingView interactive candlestick charting, an institutional market scanning loop powered by Google Gemini Pro API, and a secure multi-user architecture built on Next.js, Drizzle ORM, and SQLite.",
+    },
+    challenges: [
+      {
+        title: {
+          fr: "Flux de données WebSockets en temps réel et réactivité UI",
+          en: "Real-Time WebSocket Quote Streaming & DOM Performance",
+        },
+        description: {
+          fr: "L'actualisation continue de multiples symboles boursiers provoquait des ralentissements du DOM et des scintillements d'écran. Solution : Gestion d'état centralisée sous Zustand, throttling des événements WebSockets et animations CSS flash ciblées pour les variations de prix.",
+          en: "High-frequency quote updates across watchlist symbols caused DOM render lag and visual flicker. Solution: Deployed centralized Zustand state buffers, WebSocket event throttling, and localized CSS pulse indicators on trade price shifts.",
+        },
+      },
+      {
+        title: {
+          fr: "Prompting macroéconomique et analyse multi-facteurs Gemini",
+          en: "Macroeconomic Prompting & Multi-Factor Gemini Reasoning",
+        },
+        description: {
+          fr: "L'analyse brute des prix sans contexte macroéconomique produisait des signaux de trading imprécis. Solution : Élaboration de structures de prompts avancées intégrant les données IPC, IPP, flux des dark pools et indicateurs techniques pour calculer les 5 meilleures configurations quotidiennes.",
+          en: "Raw price data analysis produced low-confidence trading signals. Solution: Engineered structured macroeconomic prompts synthesizing CPI, PPI, dark pool flows, technical indicators, and sector strength metrics into Gemini Pro to compute top 5 trade setups with strict risk boundaries.",
+        },
+      },
+      {
+        title: {
+          fr: "Gestion des thèmes cycliques et isolation multi-utilisateurs",
+          en: "Cyclical Theme System & Multi-Tenant Watchlist Isolation",
+        },
+        description: {
+          fr: "Garantir un basculement fluide entre le mode sombre et le mode clair inspiré de Wealthsimple sans décalage d'affichage SSR. Solution : Variables CSS dynamic Tailwind v4 avec ThemeProvider Next.js et persistance des listes de surveillance associées aux ID utilisateurs SQLite via Drizzle ORM.",
+          en: "Delivering a zero-FOUC theme toggle matching Wealthsimple's light/dark aesthetics while isolating user watchlists. Solution: Custom Tailwind CSS v4 variables with Next.js ThemeProvider and relational Drizzle ORM schemas linking watchlists to authenticated user IDs.",
+        },
+      },
+    ],
+    features: [
+      {
+        fr: "Scanner de Marché IA Global (/stockreport) : Scanner automatique à bouton unique identifiant les 5 meilleures opportunités de trading quotidiennes avec ratios risque/récompense.",
+        en: "Global AI Market Scanner (/stockreport): Institutional scanning loop analyzing market sentiment and identifying top 5 trade setups with risk/reward metrics.",
+      },
+      {
+        fr: "Flux WebSockets Finnhub en Temps Réel : Liste de surveillance en direct avec clignotement dynamique vert/rouge lors des impulsions de transaction.",
+        en: "Live Finnhub WebSockets Streaming: Real-time price quote ticker updates with instant green/red flash indicators on trade executions.",
+      },
+      {
+        fr: "Graphiques Interactifs TradingView : Module de graphiques en chandeliers 90 jours (`lightweight-charts`) avec navigation fluide et indicateurs.",
+        en: "TradingView Candlestick Canvas: Interactive 90-day candlestick charting engine powered by lightweight-charts for precise technical analysis.",
+      },
+      {
+        fr: "Copilote d'Analyse Individuelle : Rapports détaillés générés par Gemini (points d'entrée, stop-loss, catalyseurs) archivés dans SQLite.",
+        en: "Individual Analyst Copilot: Multi-factor trade reports (catalysts, entry coordinates, stop-loss zones) saved per ticker inside SQLite.",
+      },
+      {
+        fr: "Inspiré par Wealthsimple & Multi-Thème : Mode sombre cockpit et mode clair épuré avec commutation fluide et authentification NextAuth.",
+        en: "Wealthsimple-Inspired Multi-Theme UI: Carbon cockpit dark mode and off-white light mode with NextAuth JWT authentication.",
+      },
+    ],
+    techExplanation: [
+      {
+        tech: "React.js / Next.js (App Router)",
+        explanation: {
+          fr: "Assure le rendu rapide des composants client, la gestion des Server Actions et les endpoints d'API serverless.",
+          en: "Powers fast client components, Server Actions, and serverless API route handlers.",
+        },
+      },
+      {
+        tech: "TradingView Lightweight Charts",
+        explanation: {
+          fr: "Moteur graphique ultra-léger et haute performance pour l'affichage interactif des chandeliers boursiers.",
+          en: "Ultra-fast charting canvas for interactive stock price action and historical technical analysis.",
+        },
+      },
+      {
+        tech: "Google Gemini Pro",
+        explanation: {
+          fr: "Génère les rapports d'analyse financière approfondis et calcule les opportunités de trading du scanner de marché.",
+          en: "Generates multi-factor financial analysis reports and computes market scan trade coordinates.",
+        },
+      },
+      {
+        tech: "Drizzle ORM / SQLite",
+        explanation: {
+          fr: "Base de données relationnelle légère et rapide assurant la persistance des utilisateurs, des watchlists et de l'historique d'analyse.",
+          en: "Type-safe relational database layer managing user sessions, custom watchlists, and AI analysis history.",
+        },
+      },
+    ],
+    contributions: [
+      {
+        fr: "Architecte et développeur unique de la plateforme full-stack Stock AI Terminal.",
+        en: "Sole architect and full-stack engineer of the Stock AI Terminal platform.",
+      },
+      {
+        fr: "Intégration des WebSockets Finnhub et du moteur de graphiques TradingView lightweight-charts.",
+        en: "Integrated Finnhub WebSockets streaming pipelines and TradingView lightweight-charts engine.",
+      },
+      {
+        fr: "Conception du pipeline d'ingénierie de prompt macroéconomique avec Google Gemini Pro API.",
+        en: "Engineered macroeconomic prompt pipelines synthesizing market indicators with Google Gemini Pro API.",
+      },
+      {
+        fr: "Création du système de thème cyclique multi-mode et authentification NextAuth.",
+        en: "Designed the Wealthsimple-inspired multi-theme system and NextAuth JWT database integration.",
+      },
+    ],
+    metrics: [
+      {
+        label: { fr: "Flux Direct", en: "Live Streaming" },
+        value: "WebSockets",
+      },
+      {
+        label: { fr: "Moteur Graphique", en: "Chart Engine" },
+        value: "TradingView",
+      },
+      {
+        label: { fr: "Modèle IA", en: "AI Engine" },
+        value: "Gemini Pro",
+      },
+      {
+        label: { fr: "Précision Scan", en: "Scan Output" },
+        value: "Top 5 Setups",
+      },
+    ],
+    image: `${IMG_PATH}/projects/stock-ai-terminal.png`,
+    tech: [
+      "React.js",
+      "Next.js",
+      "TypeScript",
+      "Tailwind CSS",
+      "Google Gemini AI",
+      "TradingView Charts",
+      "Drizzle ORM",
+      "SQLite",
+      "Finnhub WebSockets",
+      "NextAuth.js",
+      "Zustand",
+    ],
+    link: "https://github.com/yashpatel521/Stock-AI-terminal",
+  },
+  {
     id: 2,
     title: {
       fr: "Plateforme IA Entreprise & Données en Temps Réel",

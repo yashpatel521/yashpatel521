@@ -79,6 +79,36 @@ export const projects: {
       },
     },
     {
+      id: 9,
+      title: {
+        fr: "Terminal d'Analyse Boursière IA",
+        en: "Stock AI Terminal",
+      },
+      category: {
+        fr: "Fév 2026 – Présent",
+        en: "Feb 2026 – Present",
+      },
+      description: {
+        fr: "Un terminal d'analyse boursière et de scan financier par IA en temps réel. Réalisations clés : 1) Scanner de marché global alimenté par Google Gemini Pro pour identifier automatiquement les 5 meilleures opportunités de trading quotidiennes avec zones d'entrée et niveaux d'arrêt de perte. 2) Flux de cotations en temps réel via WebSockets Finnhub avec indicateurs visuels d'impulsion de prix. 3) Graphiques en chandeliers interactifs 90 jours intégrés avec le moteur TradingView (lightweight-charts). 4) Copilote d'analyse individuelle générant des rapports fondamentaux et techniques sauvegardés sous SQLite. 5) Interface sombre/claire cyclique inspirée de Wealthsimple avec authentification NextAuth et gestion d'état Zustand.",
+        en: "A real-time AI-powered stock scanning and financial intelligence terminal. Key achievements: 1) Institutional AI market scanner powered by Google Gemini Pro computing the top 5 daily stock setups with price targets, entry coordinates, and risk ratings. 2) Real-time quote watchlist powered by Finnhub WebSockets featuring dynamic trade event flash pulse indicators. 3) Unified 90-day interactive candlestick charts integrated with TradingView's lightweight-charts engine. 4) Individual analyst copilot generating multi-factor technical reports persisted in SQLite via Drizzle ORM. 5) Cyclical light/dark theme system inspired by Wealthsimple aesthetics with NextAuth JWT security and Zustand state controls.",
+      },
+      image: `${IMG_PATH}/projects/stock-ai-terminal.png`,
+      tech: [
+        "React.js",
+        "Next.js",
+        "TypeScript",
+        "Tailwind CSS",
+        "Google Gemini AI",
+        "TradingView Charts",
+        "Drizzle ORM",
+        "SQLite",
+        "Finnhub WebSockets",
+        "NextAuth.js",
+        "Zustand",
+      ],
+      link: "https://github.com/yashpatel521/Stock-AI-terminal",
+    },
+    {
       id: 2,
       title: {
         fr: "Plateforme IA Entreprise & Données en Temps Réel",

@@ -27,6 +27,8 @@ I am a passionate **Full-Stack Engineer** based in Montreal, QC, dedicated to bu
 
 ### 🌟 **Featured Projects**
 
+- 📈 **[Stock AI Terminal](https://github.com/yashpatel521/Stock-AI-terminal)** — High-performance financial analytics workstation with real-time Finnhub WebSockets streaming, Google Gemini Pro institutional market scanner (/stockreport), TradingView candlestick charts, Drizzle ORM, and Wealthsimple-inspired multi-theme system.
+  - *Tech*: `React.js`, `Next.js`, `TypeScript`, `Tailwind CSS`, `Gemini Pro`, `TradingView Charts`, `Drizzle ORM`, `SQLite`, `Finnhub WebSockets`
 - 🎬 **[YouTube Shorts AI Automation Studio](https://github.com/yashpatel521/youtube-short-AI-automation)** — Autonomous desktop studio automating 9:16 vertical video script generation, neural voice synthesis, clip splicing, and auto-publishing to YouTube. ([Live Channel](https://www.youtube.com/@factpulseai100) | [GitHub Repo](https://github.com/yashpatel521/youtube-short-AI-automation))
   - *Tech*: `Python`, `FastAPI`, `React 19`, `Vite`, `Gemini 2.5 Flash`, `Edge TTS`, `MoviePy`, `SQLite`, `YouTube API`
 - 🎨 **[L'Original – Urban Art Gallery & Platform](https://www.loriginal.org/)** — Live production front-end engineering, mobile-first responsive UI, interactive artist card-swipe engine, and multilingual review carousels.
