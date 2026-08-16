@@ -46,6 +46,36 @@ export const projects: {
       link: "https://www.loriginal.org/",
     },
     {
+      id: 8,
+      title: {
+        fr: "YouTube Shorts AI Automation Studio",
+        en: "YouTube Shorts AI Automation Studio",
+      },
+      category: {
+        fr: "Jan 2026 – Présent",
+        en: "Jan 2026 – Present",
+      },
+      description: {
+        fr: "Studio bureau d'IA autonome et chaîne d'automatisation pour la création, le montage et la publication de vidéos verticales 9:16 YouTube Shorts. Réalisations clés : 1) Scénarisation IA alimentée par Google Gemini 2.5 Flash pour des formats viraux à forte rétention (Psychologie sombre, Mystères, 'Would You Rather'). 2) Synthèse vocale neuronale multi-locuteurs via Edge TTS avec sous-titres animés dynamiques incrustés mot par mot. 3) Moteur d'assemblage vidéo automatique MoviePy 2.0 avec récupération de séquences stock HD Pexels. 4) Outil de remix viral en un clic et tableau de bord d'analyse du canal YouTube. 5) Planificateur d'auto-publication en arrière-plan avec persistance SQLite et intégration OAuth2 YouTube Data API v3.",
+        en: "Autonomous AI desktop studio and pipeline automating the creation, editing, and publishing of vertical 9:16 YouTube Shorts. Key achievements: 1) AI script generation powered by Google Gemini 2.5 Flash for high-retention viral formats (Dark Psychology, Mysteries, 'Would You Rather'). 2) Multi-speaker neural speech synthesis via Edge TTS with dynamic word-level animated captions overlay. 3) MoviePy 2.0 automated video compilation engine integrating HD stock footage from Pexels API. 4) One-click viral short remixer and YouTube channel analytics dashboard. 5) Resilient background scheduler bot with SQLite state storage and YouTube Data API v3 OAuth2 auto-publishing.",
+      },
+      image: `${IMG_PATH}/projects/youtube-short-ai.png`,
+      tech: [
+        "Python",
+        "FastAPI",
+        "React.js",
+        "Vite",
+        "Tailwind CSS",
+        "TypeScript",
+        "MoviePy",
+        "Gemini AI",
+        "Edge TTS",
+        "SQLite",
+        "YouTube API",
+      ],
+      link: "https://github.com/yashpatel521/youtube-short-AI-automation",
+    },
+    {
       id: 2,
       title: {
         fr: "Plateforme IA Entreprise & Données en Temps Réel",

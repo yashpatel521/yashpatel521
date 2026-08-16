@@ -3,6 +3,7 @@ import ProjectDetailClient from "./ProjectDetailClient";
 export async function generateStaticParams() {
   return [
     { id: "7" },
+    { id: "8" },
     { id: "2" },
     { id: "3" },
     { id: "4" },

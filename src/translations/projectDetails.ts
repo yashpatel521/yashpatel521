@@ -146,6 +146,156 @@ export const projectDetails: ProjectDetailTranslationItem[] = [
     link: "https://www.loriginal.org/",
   },
   {
+    id: 8,
+    title: {
+      fr: "YouTube Shorts AI Automation Studio",
+      en: "YouTube Shorts AI Automation Studio",
+    },
+    subtitle: {
+      fr: "Studio Bureau d'IA & Génération Vidéo Automatique",
+      en: "Desktop AI Studio & Automated Video Pipeline",
+    },
+    overview: {
+      fr: "YouTube Shorts AI Automation Studio est une application desktop full-stack autonome conçue pour automatiser entièrement la création, le montage et la publication de vidéos verticales YouTube Shorts au format 9:16. Le système combine la génération de scénarios viraux via l'API Google Gemini 2.5 Flash, la synthèse vocale neuronale via Edge TTS, le découpage et sous-titrage automatique avec MoviePy, ainsi que l'auto-publication directe sur YouTube via l'API YouTube Data v3.",
+      en: "YouTube Shorts AI Automation Studio is an autonomous full-stack desktop application engineered to automate the end-to-end production, compilation, and publishing of vertical 9:16 YouTube Shorts. The system fuses viral script generation via Google Gemini 2.5 Flash API, multi-voice neural TTS synthesis via Edge TTS, automated clip splicing with MoviePy, dynamic subtitle overlay rendering, and seamless automated posting via YouTube Data API v3.",
+    },
+    challenges: [
+      {
+        title: {
+          fr: "Synchronisation voix, sous-titres et clips vidéo 9:16",
+          en: "Audio, Subtitle & Vertical Video Splicing Synchronization",
+        },
+        description: {
+          fr: "Le rendu de vidéos verticales avec incrustation dynamique de sous-titres mot par mot entraînait des désynchronisations audio et un temps de traitement élevé. Solution : Optimisation du pipeline de rendu MoviePy 2.0, génération d'instantanés de timing sous-titres avec Edge TTS, et accélération par traitement asynchrone FastAPI.",
+          en: "Rendering vertical 9:16 video with word-by-word animated subtitles introduced audio drift and long compilation times. Solution: Optimized MoviePy 2.0 rendering pipeline, extracted precise timestamp markers from Edge TTS, and leveraged FastAPI async workers for background video assembly.",
+        },
+      },
+      {
+        title: {
+          fr: "Génération de scripts à fort taux de rétention (>90%)",
+          en: "High-Retention (>90%) Viral Script Prompting Engine",
+        },
+        description: {
+          fr: "Les scripts génériques manquaient d'accroche et provoquaient l'abandon des spectateurs après quelques secondes. Solution : Conception d'ingénierie de prompt avancée sous Gemini 2.5 Flash avec 6 formats viraux spécialisés (Dark Psychology, Sci-Fi What-If, Reddit Twists) intégrant des hooks de 2 secondes et des CTAs stratégiques.",
+          en: "Generic AI scripts suffered from weak retention and low viewer engagement. Solution: Architected specialized prompt engineering routines powered by Gemini 2.5 Flash targeting 6 proven viral hooks (Dark Psychology, Sci-Fi What-If, Reddit Twists) with forced 2-second curiosity hooks and engagement CTAs.",
+        },
+      },
+      {
+        title: {
+          fr: "Publication automatique résiliente et sécurité OAuth",
+          en: "Autonomous YouTube Upload Scheduler & OAuth Resilience",
+        },
+        description: {
+          fr: "L'automatisation du téléchargement en arrière-plan faisait face à des expirations de jetons OAuth2 et des erreurs de quota. Solution : Définition d'un worker SQLite d'arrière-plan avec rafraîchissement automatique du jeton YouTube API v3 et file d'attente de tâches sécurisée.",
+          en: "Background automated uploads faced OAuth token expiration and upload quota throttles. Solution: Developed a background SQLite task worker featuring automatic OAuth refresh token handling, upload retries, and scheduled queue state management.",
+        },
+      },
+    ],
+    features: [
+      {
+        fr: "Studio de Génération 6 Formats Viraux : Formats optimisés pour l'engagement (Dark Psychology, Reddit Stories, Would You Rather, Sci-Fi What-If).",
+        en: "6-Viral Format Studio: Purpose-built script selector tailored for maximum viewer retention (Dark Psychology, Reddit Stories, Would You Rather, Sci-Fi What-If).",
+      },
+      {
+        fr: "Synthèse Vocale Neurone & Sous-titres Animés : Voix multi-locuteurs fluides via Edge TTS avec sous-titrage stylisé dynamique mot par mot.",
+        en: "Neural TTS & Dynamic Captions: Multi-speaker natural voice synthesis via Edge TTS integrated with highlighted word-level animated subtitles.",
+      },
+      {
+        fr: "Remixeur Viral & Intégration Pexels : Récupération automatique de séquences d'arrière-plan HD libres de droits et outil de remix de Shorts existants.",
+        en: "Viral Remixer & Stock Footage Integration: Automatic HD 9:16 background video fetching via Pexels API and one-click YouTube short remixer tool.",
+      },
+      {
+        fr: "Planificateur d'Auto-publication : Bot d'arrière-plan résilient pour planifier et poster automatiquement des vidéos sur YouTube via OAuth2.",
+        en: "Auto-Post Scheduler: Resilient background bot to schedule, manage queues, and auto-upload rendered Shorts using YouTube Data API v3.",
+      },
+      {
+        fr: "Tableau de Bord & Analytics : Vues d'ensemble des métriques de chaîne et rapports de viralité en temps réel.",
+        en: "Channel Analytics Dashboard: Real-time channel telemetry, virality scoring, and local video library management.",
+      },
+    ],
+    techExplanation: [
+      {
+        tech: "Python / FastAPI",
+        explanation: {
+          fr: "Assure le traitement asynchrone du backend, l'orchestration des tâches d'IA et la gestion de la base de données SQLite.",
+          en: "Handles asynchronous backend processing, AI pipeline orchestration, and SQLite state persistence.",
+        },
+      },
+      {
+        tech: "MoviePy / ImageMagick / Edge TTS",
+        explanation: {
+          fr: "Moteur de rendu vidéo 9:16 assurant le découpage des clips, l'incrustation audio et la génération de sous-titres animés.",
+          en: "Powers 9:16 vertical video compilation, audio track mixing, and animated text overlay rendering.",
+        },
+      },
+      {
+        tech: "React 19 / Vite / Tailwind CSS",
+        explanation: {
+          fr: "Fournit une interface utilisateur moderne et réactive en mode sombre avec effets de verre (glassmorphism) et contrôle d'automatisation.",
+          en: "Delivers a fast, responsive dark-mode studio UI with rich glassmorphism aesthetics and live status monitoring.",
+        },
+      },
+      {
+        tech: "Google Gemini 2.5 Flash",
+        explanation: {
+          fr: "Génère instantanément des scripts viraux optimisés avec hooks psychologiques et métadonnées SEO YouTube.",
+          en: "Generates high-retention video scripts, curiosity hooks, and SEO-optimized YouTube titles & descriptions.",
+        },
+      },
+    ],
+    contributions: [
+      {
+        fr: "Conception et développement complet de l'architecture full-stack (FastAPI backend + React frontend).",
+        en: "Designed and implemented the complete full-stack architecture from ground up (FastAPI backend + React frontend).",
+      },
+      {
+        fr: "Création du moteur d'assemblage vidéo autonome MoviePy avec intégration Pexels API et Edge TTS.",
+        en: "Built the autonomous MoviePy video assembly engine with Pexels API stock footage pipeline and Edge TTS.",
+      },
+      {
+        fr: "Développement du système d'ingénierie de prompt sous Gemini 2.5 Flash pour 6 formats viraux distincts.",
+        en: "Engineered high-retention Gemini 2.5 Flash prompt workflows optimized for 6 distinct viral video formats.",
+      },
+      {
+        fr: "Mise en place de l'intégration OAuth2 YouTube Data API v3 pour la publication automatique programmée.",
+        en: "Integrated OAuth2 YouTube Data API v3 workflow enabling automated video publishing and scheduled queues.",
+      },
+    ],
+    metrics: [
+      {
+        label: { fr: "Formats Viraux", en: "Viral Formats" },
+        value: "6",
+      },
+      {
+        label: { fr: "Ratio Vidéo", en: "Aspect Ratio" },
+        value: "9:16",
+      },
+      {
+        label: { fr: "Automatisation", en: "Automation" },
+        value: "100%",
+      },
+      {
+        label: { fr: "Temps Rendu", en: "Render Speed" },
+        value: "<30s",
+      },
+    ],
+    image: `${IMG_PATH}/projects/youtube-short-ai.png`,
+    tech: [
+      "Python",
+      "FastAPI",
+      "React.js",
+      "Vite",
+      "Tailwind CSS",
+      "TypeScript",
+      "MoviePy",
+      "Google Gemini AI",
+      "Edge TTS",
+      "SQLite",
+      "YouTube API",
+    ],
+    link: "https://github.com/yashpatel521/youtube-short-AI-automation",
+  },
+  {
     id: 2,
     title: {
       fr: "Plateforme IA Entreprise & Données en Temps Réel",
