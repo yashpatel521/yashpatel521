@@ -212,6 +212,10 @@ export const projectDetails: ProjectDetailTranslationItem[] = [
         fr: "Tableau de Bord & Analytics : Vues d'ensemble des métriques de chaîne et rapports de viralité en temps réel.",
         en: "Channel Analytics Dashboard: Real-time channel telemetry, virality scoring, and local video library management.",
       },
+      {
+        fr: "Répondeur Automatique de Commentaires IA : Bot intelligent analysant et répondant automatiquement aux commentaires des spectateurs via l'API Gemini 2.5 Flash & YouTube CommentThreads.",
+        en: "AI Auto-Comment Responder Bot: Intelligent automated comment analysis and response engine powered by Gemini 2.5 Flash & YouTube CommentThreads API.",
+      },
     ],
     techExplanation: [
       {
@@ -257,8 +261,8 @@ export const projectDetails: ProjectDetailTranslationItem[] = [
         en: "Engineered high-retention Gemini 2.5 Flash prompt workflows optimized for 6 distinct viral video formats.",
       },
       {
-        fr: "Mise en place de l'intégration OAuth2 YouTube Data API v3 pour la publication automatique programmée.",
-        en: "Integrated OAuth2 YouTube Data API v3 workflow enabling automated video publishing and scheduled queues.",
+        fr: "Mise en place de l'intégration OAuth2 YouTube Data API v3 pour la publication automatique programmée et la réponse automatique aux commentaires.",
+        en: "Integrated OAuth2 YouTube Data API v3 workflow enabling automated video publishing and AI-powered comment auto-replies.",
       },
     ],
     metrics: [
